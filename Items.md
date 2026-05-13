@@ -1,3 +1,5 @@
+All the items that the APWorld can generate.
+
 # Progression Items
 All of these items count towards scaling the above factors, *except* for coins.
 - **Extra Bot**: Start each heist with one extra bot.

@@ -2,12 +2,25 @@ Criminal Dawn has a unique gameplay loop compared to vanilla PAYDAY 2 where you 
 
 To limit how far you can go, there's a custom **point of no return system**. Upon masking up, a point of no return will begin ticking for the remainder of the heist - this starts at 10 minutes, but extends each time you receive a progression item. After finishing a heist, the time remaining carries over into the next heist - if you had 3 minutes left, you'll still have 3 minutes left.
 
-Upon failing a heist, running out of time, or manually aborting the run, your build is reset. You can check your current build by clicking on skills or perks in the inventory, but you can also assign a keybind for it in the mod options to view your build at any time (`Options > Mod Keybinds > Criminal Dawn Upgrades`).
+As you progress through a run the number of points you gain increases, but so does the difficulty. If you find the mod too easy or too hard, there are some adjustments you can make in the mod options (`Options > Mod Options > Criminal Dawn`):
+- **Difficulty**: Adjusts the difficulty cap. Over your playthrough and as you progress through a run, the difficulty will inch closer towards the cap.
+- **Mutator Mode**: Allows you to change how mutators are applied, or if they should apply at all:
+  - **Off:** No random mutators will generate. Cloaker Arrest, Friendly Fire (Hard+), and Winters' Shields (Death Wish+) will still be enabled.
+  - **On:** Number of mutators will scale with heist number (1 mutator for first heist, 2 for second heist, etc).
+  - **On + Scaling (default):** Number of mutators will also scale with items received in the same way as difficulty.
+  - **Inverted Scaling:** Number of mutators will start maxed out (based on difficulty setting), but _decrease_ as you receive items.
+- **Heist Toggles**: Allows you to enable or disable heists in each tier. You still need to own the DLC for a heist to be enabled, even if it's enabled in this menu. Stealth only heists can be found in the following tiers, if you don't want to play them:
+  - **Tier 1**: Car Shop.  
+  - **Tier 3**: Shadow Raid.  
+  - **Tier 4**: Murky Station & Yacht Heist.  
+  - **Tier 5**: Breakin' Feds.
+
+Upon failing a heist, running out of time, or manually aborting the run, your build is reset. You can check your current build by clicking on skills or perks in the inventory, but you can also assign a keybind for it in the options to view your build at any time (`Options > Mod Keybinds > Criminal Dawn Upgrades`).
 
 The number of progression items received doesn't just increase the amount of time you have per run. It also affects the following:
 - Objective speed (drills, hacks, arbitrary timers).
-- Difficulty scaling (the base difficulty increases as you receive items, and as you get deeper into a run).
-- Mutators (more mutators become active as you receive items, and for each heist you complete in a run).
+- Starting difficulty.
+- Starting mutators.
 
 # Changes From Vanilla
 - **Kickstarter** is guaranteed to repair drills on melee (50% chance in vanilla).

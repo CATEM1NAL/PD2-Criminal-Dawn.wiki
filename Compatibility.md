@@ -1,17 +1,17 @@
-## Multiplayer Compatibility
+# Multiplayer Compatibility
 As long as everyone that wants to play together connects to the same multiworld slot, you can play multiplayer just fine. Players on different slots can't crossplay due to potential issues with goal conflicts.
 
 Because all it takes is connecting to the slot to play multiplayer, this means anyone else in the multiworld can join your game at any time if they wish! Get BKd and don't know what to do? Join the Payday lobby and help out!
 
-## DLC Compatibility
+# DLC Compatibility
 All DLC that you verifiably own is accounted for by the mod, and the corresponding content is automatically added into the appropriate pools.
 
-## Mod Compatibility
+# Mod Compatibility
 As long as it isn't a gameplay overhaul or a mod that adds new content (new weapons, new heists, etc) it should work fine! Custom weapons will probably be available from the start, and custom heists just won't appear at all.
 
 The world has built in support for BigLobby, but in my testing it seemed a little unstable. I left it in as an option in the YAML since it *is* pretty neat, even if a little broken. I don't recommend it as a serious option though.
 
-### HUD Compatibility
+## HUD Compatibility
 If a HUD adds a stamina bar, you will probably want to turn it off (stamina is disabled in Criminal Dawn).
 
 The main issues you might come across are related to the assault ticker and hostage counters, as this mod makes some changes to them. If a HUD uses the default assault panel (or gives you an option to use the default assault panel), it will probably be fine!
@@ -46,5 +46,5 @@ Through various settings it's possible to replace the heist timer with the PONR 
 
 **[Better Assault Indicator](https://modworkshop.net/mod/22712):** Doesn't work - hides hostage counter and no assault indicator.
 
-## VR Compatibility
+# VR Compatibility
 Untested. Feel free to give it a shot and tell me how it goes, but realistically it *should* work? The VR exclusive skill/perk bonuses are not part of this mod, but if QuickMenu works in VR then the mod should be fully playable.

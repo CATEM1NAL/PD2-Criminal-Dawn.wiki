@@ -1,7 +1,7 @@
 All the items that the APWorld can generate.
 
 # Progression Items
-All of these items count towards scaling the above factors, *except* for coins.
+All of these items count towards time/objective speed/difficulty scaling, *except* for coins.
 - **Extra Bot**: Start each heist with one extra bot.
 - **Extra Life**: Start each run with one extra life (restores a life mid-run).
 - **Skill**: Gain a random skill that gets re-rolled at the start of each run.

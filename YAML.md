@@ -97,7 +97,7 @@ Disables the timer after obtaining all progression items, putting you squarely i
 Death links are sent when a heist is failed. Receiving a death link causes you to lose a life the next time you take damage. You can only lose one life this way - multiple queued death links will not take multiple lives.
 
 ## Early Bot
-The early game can be quite rough when playing solo. Without a way to self revive, your run is guaranteed to end as soon as you go down regardless of how many lives you have - this setting is here to fix that by guaranteeing a bot always generates within sphere 1, making the early game significantly more comfortable. If playing alone this is recommended to stay on - if you're planning on playing multiplayer, this doesn't matter nearly as much and you can turn it off.
+The early game can be quite rough when playing solo. Without a way to self revive, your run is guaranteed to end as soon as you go down regardless of how many lives you have - this setting is here to alleviate that by guaranteeing a bot always generates within sphere 1, making the early game significantly more comfortable. If playing alone this is recommended to stay on - if you're planning on playing multiplayer, this doesn't matter nearly as much and you can turn it off.
 
 ## BigLobby
 Mod compatibility option. This requires the BigLobby mod to be installed and increases the number of extra bots from 3 to 19. This has not been thoroughly tested and may be unstable, but it is *incredibly* funny.

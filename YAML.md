@@ -1,47 +1,47 @@
 These settings matter during generation and will dictate your progression, so it's important to get these right! 
 
-## Presets
+# Presets
 The recommended way of setting up your YAML is to start from one of the presets. These are tailored specifically for different purposes, and cover a good range of playthrough lengths.
 
 The time estimates given are assuming no interruptions and progression items being received at a quick pace.
 
-### 4 Heists
+## 4 Heists
 _This is the same as the default YAML._  
 Made as a quicker alternative to the 6 heist mode, this skips the small heists and puts you straight into the bigger ones.  
 **Goal**: Original  
 **Run Length** & **Safe House Tiers**: 4  
 **Score Checks**: 68
 
-### 6 Heists (~8 hours)
+## 6 Heists (~8 hours)
 The original experience. This is a long playthrough and can be a slow burn, taking an hour or two for just a single heist completion.  
 **Goal**: Original  
 **Run Length** & **Safe House Tiers**: 6  
 **Score Checks**: 72
 
-### Campaign (~4 hours)
+## Campaign (~4 hours)
 *Make sure to pick a campaign, or it'll default to Classics.*  
 A concise mode that can be finished in an evening. Some campaigns are harder than others and as such play time may differ slightly on a per-campaign basis.  
 **Goal**: Campaign  
 **Safe House Tiers**: 1  
 **Score Checks**: 77
 
-### 3240 points
+## 3240 points
 Intended as a simpler, less demanding mode that can be completed within a few hours. Heist completions don't matter, so you can just focus on playing random heists.  
 **Goal**: Score  
 **Safe House Tiers**: 2  
 **Score Checks**: 64
 
-## Settings
+# Settings
 If you want to get your hands deep into the settings yourself, here's some info on what they do and how they work.
 
-### Goal
+## Goal
 **Original**: Heists are randomly generated using a tiering system, where the heists get more complex/grander in scope as you progress. You win after successfully completing a run, where the last heist will always be *White House* or *[Crude Awakening](https://store.steampowered.com/app/2353512)*.
 
 **Campaign**: Heists are fixed, and you win after completing every heist in the campaign in a single run.
 
 **Score**: Heists are fully random and forgo the tiering system, meaning you can get any heist at any time. You win after maxing out your score.
 
-### Campaign
+## Campaign
 *Only used if "Campaign" is selected as the goal.*  
 All DLC in a campaign must be owned in order to play it - if you don't own a DLC, the game will refuse to let you continue.  
 Note that some heists are flagged as **licensed content** - these heists are only accessible to players that purchased PAYDAY 2 prior to the *18th of August, 2024*. If you bought the game after that date, any campaigns containing licensed content are sadly unplayable.
@@ -76,26 +76,26 @@ Reservoir Dogs (licensed content), Brooklyn Bank, Shacklethorne Auction, Breakin
 **Follow The Money**: Every bank heist.   
 Bank Heist: Cash, GO Bank, Brooklyn Bank, [San Martín Bank](https://store.steampowered.com/app/1252200), First World Bank, [Big Bank](https://store.steampowered.com/app/306690).
 
-### Run Length
+## Run Length
 *Only used if "Original" is selected as the goal.*  
 How many heists you need to beat for a run to be considered successful. Run lengths below 6 skip the early heist tiers, jumping you straight into the bigger heists.
 
 Recommended to use either 4 or 6. Going above 6 isn't feasible with the way the mod is currently designed.
 
-### Score Checks
+## Score Checks
 The base number of score checks. This is modified during generation to account for safehouse tiers or simply not having enough checks, so I wouldn't worry *too* much about getting this right. The only major concern would be setting this too high, as the score required for each check is 1 higher than the previous check - this means it scales quite more the higher it gets.
 
-### Safehouse Tiers
+## Safehouse Tiers
 How many times the safehouse can be upgraded. Each tier adds 8 score checks. Setting this too high can cause generation to consistently fail with the "Score" goal. When using other goals, the number of tiers is capped at run length.
 
-### Infinite Time
+## Infinite Time
 Disables the timer after obtaining all progression items, putting you squarely in go mode.
 
-### Death Link
+## Death Link
 Death links are sent when a heist is failed. Receiving a death link causes you to lose a life the next time you take damage. You can only lose one life this way - multiple queued death links will not take multiple lives.
 
-### Early Bot
+## Early Bot
 The early game can be quite rough when playing solo. Without a way to self revive, your run is guaranteed to end as soon as you go down regardless of how many lives you have - this setting is here to fix that by guaranteeing a bot always generates within sphere 1, making the early game significantly more comfortable. If playing alone this is recommended to stay on - if you're planning on playing multiplayer, this doesn't matter nearly as much and you can turn it off.
 
-### BigLobby
+## BigLobby
 Mod compatibility option. This requires the BigLobby mod to be installed and increases the number of extra bots from 3 to 19. This has not been thoroughly tested and may be unstable, but it is *incredibly* funny.

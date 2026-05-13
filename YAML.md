@@ -88,6 +88,8 @@ The base number of score checks. This is modified during generation to account f
 ## Safehouse Tiers
 How many times the safehouse can be upgraded. Each tier adds 8 score checks. Setting this too high can cause generation to consistently fail with the "Score" goal. When using other goals, the number of tiers is capped at run length.
 
+This can affect how long a playthrough takes somewhat considerably, as each tier adds an additional 23 checks. On the flipside, setting it too low can cause the game to become bloated with score checks if there aren't enough available locations. There's a delicate balance of safehouse tiers to score checks that needs to be maintained, which is why starting with one of the presets is highly recommended.
+
 ## Infinite Time
 Disables the timer after obtaining all progression items, putting you squarely in go mode.
 

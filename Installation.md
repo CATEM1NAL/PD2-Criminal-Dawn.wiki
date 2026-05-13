@@ -1,6 +1,6 @@
 _This APWorld requires your Archipelago launcher to be _at least_ [**v0.6.7**](https://github.com/ArchipelagoMW/Archipelago/releases/tag/0.6.7)._
 
-## BLT Mod
+# BLT Mod
 Make sure you have [SuperBLT](https://superblt.znix.xyz/) installed, and then extract `BLT-Criminal_Dawn.zip` into `PAYDAY 2/mods`. There are a few dependencies which BLT will prompt you to install after launching the game with Criminal Dawn. Download them, restart the game, and you should be good to go. You'll know if the mod is working because you will have a fresh save file and the game will have an orange/pink colour palette (instead of blue). After verifying that the mod is loading correctly, you need to restart the game before you can start playing.
 
 ## APWorld

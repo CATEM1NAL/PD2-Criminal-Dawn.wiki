@@ -1,0 +1,1 @@
+[**Latest Release**](https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/latest) • [**APWorld Repo**](https://github.com/CATEM1NAL/Archipelago/tree/payday2)

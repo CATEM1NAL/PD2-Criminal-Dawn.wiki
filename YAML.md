@@ -43,7 +43,7 @@ If you want to get your hands deep into the settings yourself, here's some info 
 
 ## Campaign
 *Only used if "Campaign" is selected as the goal.*  
-All DLC in a campaign must be owned in order to play it - if you don't own a DLC, the game will refuse to let you continue.  
+All DLC in a campaign must be owned in order to play it - if you don't own it, the game won't let you play.  
 Note that some heists are flagged as **licensed content** - these heists are only accessible to players that purchased PAYDAY 2 prior to the *18th of August, 2024*. If you bought the game after that date, any campaigns containing licensed content are sadly unplayable.
 
 **Classics**: The six launch heists from PD:TH.  

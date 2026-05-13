@@ -42,7 +42,8 @@ If you want to get your hands deep into the settings yourself, here's some info 
 **Score**: Heists are fully random and forgo the tiering system, meaning you can get any heist at any time. You win after maxing out your score.
 
 ## Campaign
-*Only used if "Campaign" is selected as the goal.*  
+*Only used if "Campaign" is selected as the goal.*
+
 All DLC in a campaign must be owned in order to play it - if you don't own it, the game won't let you play.  
 Note that some heists are flagged as **licensed content** - these heists are only accessible to players that purchased PAYDAY 2 prior to the *18th of August, 2024*. If you bought the game after that date, any campaigns containing licensed content are sadly unplayable.
 
@@ -77,7 +78,8 @@ Reservoir Dogs (licensed content), Brooklyn Bank, Shacklethorne Auction, Breakin
 Bank Heist: Cash, GO Bank, Brooklyn Bank, [San Martín Bank](https://store.steampowered.com/app/1252200), First World Bank, [Big Bank](https://store.steampowered.com/app/306690).
 
 ## Run Length
-*Only used if "Original" is selected as the goal.*  
+*Only used if "Original" is selected as the goal.*
+
 How many heists you need to beat for a run to be considered successful. Run lengths below 6 skip the early heist tiers, jumping you straight into the bigger heists.
 
 Recommended to use either 4 or 6. Going above 6 isn't feasible with the way the mod is currently designed.

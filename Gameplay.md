@@ -8,3 +8,43 @@ The number of progression items received doesn't just increase the amount of tim
 - Objective speed (drills, hacks, arbitrary timers).
 - Difficulty scaling (the base difficulty increases as you receive items, and as you get deeper into a run).
 - Mutators (more mutators become active as you receive items, and for each heist you complete in a run).
+
+# Changes From Vanilla
+- **Kickstarter** is guaranteed to repair drills on melee (50% chance in vanilla).
+- If you get the associated skill, all drills are guaranteed to be auto restarters (max 30% chance in vanilla).
+- Stamina has been removed.
+- Remaining downs now persist between heists. You restore one between heists.
+- You come out of custody with no extra downs (all downs in vanilla).
+- Doctor bags only restore one down (all downs in vanilla).
+- Player base health has been slightly reduced to 200 (230 in vanilla).
+- Lighter armours recover faster, while heavier armours take longer to recover:
+  - **Two-Piece Suit:** 1s regen (affected by suppression).
+  - **Lightweight Ballistic Vest:** 1.5s regen (affected by suppression).
+  - **Ballistic Vest:** 2.5s regen (affected by suppression).
+  - **Heavy Ballistic Vest:** 3.5s regen (affected by suppression).
+  - **Flak Jacket:** 4.5s regen (ignores suppression).
+  - **Combined Tactical Vest:** 6s regen (ignores suppression).
+  - **Improved Combined Tactical Vest:** 7.5s regen (ignores suppression).
+- **Tooth and Claw** (Hitman 9) isn't a fixed 1.5s armour regen on armour break - it's now half of your normal regen time, to a minimum of 1.5s.
+- Enemy health is locked at **Overkill** values on all difficulties, with a lower headshot/crit multiplier (same as vanilla Normal/Hard).
+- Enemy base damage is locked at **Hard** values, with some tweaks for problematic enemies to bring them in line.
+  - Enemy damage fall-off/ramp-up values are based on **Overkill**/**Mayhem**.
+- Friendly fire is enabled on Hard+, with the damage multiplier increasing by 100% on Very Hard and Overkill (total of 300% team damage).
+- Cloaker cuffing is enabled by default, with a chance to be disabled on Very Hard+.
+- Snipers don't have lasers on Mayhem+, and now fire tracers.
+- Shields are replaced with Winters shields on Death Wish+.
+- Enemies cannot penetrate player armour.
+- Enemies cannot pick up bags.
+- Damage grace period only applies on armour break and duration varies with difficulty. Additionally, revive health is different per difficulty:
+  - **Normal:** 2 second grace period, revived with 50% health (10% more than vanilla).
+  - **Hard:** 1.5 second grace period, revived with 40% health (same as vanilla).
+  - **Very Hard:** 1 second grace period, revived with 30% health (10% less than vanilla).
+  - **Overkill:** 0.75 second grace period, revived with 25% health (15% less than vanilla).
+  - **Mayhem:** 0.5 second grace period, revived with 20% health (10% more than vanilla).
+  - **Death Wish:** 0.25 second grace period, revived with 15% health (5% more than vanilla).
+  - **Death Sentence:** No grace period, revived with 10% health (same as vanilla).
+- Dodge is no longer random, instead stacking for each shot you take until it exceeds 100%. With 25% dodge you will take 3 shots and then dodge 1, for example.
+  - Each consecutive dodge also adds a stack of **entropy** (5% dodge penalty) to prevent insane dodge values from being untouchable. Entropy is reset upon taking damage.
+- Sicario's smoke bomb now provides a fixed +50% dodge (unaffected by entropy and works with armour).
+- **Agility Shield** (Sicario 7) recovers 10% of your armour on dodge (all armour in vanilla).
+- Damage taken cannot be reduced below 1.

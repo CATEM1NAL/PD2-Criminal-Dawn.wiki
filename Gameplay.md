@@ -13,7 +13,7 @@ The number of progression items received doesn't just increase the amount of tim
 - **Kickstarter** is guaranteed to repair drills on melee (50% chance in vanilla).
 - If you get the associated skill, all drills are guaranteed to be auto restarters (max 30% chance in vanilla).
 - Stamina has been removed.
-- Remaining downs now persist between heists. You restore one between heists.
+- Remaining downs persist between heists. You restore one between heists.
 - You come out of custody with no extra downs (all downs in vanilla).
 - Doctor bags only restore one down (all downs in vanilla).
 - Player base health has been slightly reduced to 200 (230 in vanilla).

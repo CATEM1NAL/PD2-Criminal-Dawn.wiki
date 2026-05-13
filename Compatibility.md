@@ -25,7 +25,8 @@ Below is a list of every HUD mod that I've tested, how well they work, and any a
 **[BL2HUD](https://modworkshop.net/mod/23623):** Works perfectly.  
 **[Minimalist HUD Ultimate](https://modworkshop.net/mod/36309):** Works perfectly.
 
-**[Enhanced Vanilla Hud](https://modworkshop.net/mod/43776):** Works perfectly, stamina circle can be disabled at `HUD > Player HUD > Stamina Display`.  
+**[Enhanced Vanilla Hud](https://modworkshop.net/mod/43776):** Works perfectly, stamina circle can be disabled at  
+`HUD > Player HUD > Stamina Display`.  
 **[HEVHUD](https://modworkshop.net/mod/27954):** Works perfectly, but can't disable stamina bar.
 
 **[Warframe HUD](https://modworkshop.net/mod/36010):** Works perfectly, but some buffs may show incorrect values.  
@@ -34,13 +35,16 @@ Below is a list of every HUD mod that I've tested, how well they work, and any a
 Stamina circle can be disabled at `General HUD Panel Options > Player Panel > Show Stamina`.  
 
 **[Void UI](https://modworkshop.net/mod/20997):** Works perfectly after disabling assault panel.  
-**[CS HUD](https://modworkshop.net/mod/29734):** Works perfectly after disabling assault panel (`Components > Assault Panel`).  
-**[Hotline Miami Hud](https://modworkshop.net/mod/27294):** Works perfectly after disabling assault panel (`Hud Options > Assault Panel > Flashing Assault Panel`).  
+**[CS HUD](https://modworkshop.net/mod/29734):** Works perfectly after disabling assault panel  
+(`Components > Assault Panel`).  
+**[Hotline Miami Hud](https://modworkshop.net/mod/27294):** Works perfectly after disabling assault panel  
+(`Hud Options > Assault Panel > Flashing Assault Panel`).  
 **[Restoration HUD](https://modworkshop.net/mod/28118):** Works perfectly after disabling assault panel, but first you have to turn the HUD on (why is it off by default???).  
 Enable "Alpha HUD On/Off". Disable "Debug Stamina Indicator" and "Alpha Assault Tape".
 
 **[PDTH HUD](https://modworkshop.net/mod/19900):** Works, but no assault indicator. Fixed by disabling "PDTH Style HUD Assault Corner", but ruins the aesthetic.  
-**[Sora's HUD Reborn](https://modworkshop.net/mod/22152):** Works, but no assault indicator. Stamina bar can be disabled at `HUD Options > Activate the Stamina Bar`.  
+**[Sora's HUD Reborn](https://modworkshop.net/mod/22152):** Works, but no assault indicator. Stamina bar can be disabled at  
+`HUD Options > Activate the Stamina Bar`.  
 **[HoloUI](https://modworkshop.net/mod/12501):** Works, but assault panel is broken. Easiest fix is disabling "Assault HUD" on the "Main" tab, though this looks out of place.  
 Through various settings it's possible to replace the heist timer with the PONR timer, but it's a little jank.
 

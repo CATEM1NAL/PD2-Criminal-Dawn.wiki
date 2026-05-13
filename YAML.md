@@ -19,7 +19,7 @@ The original experience. This is a long playthrough and can be a slow burn, taki
 **Score Checks**: 72
 
 ## Campaign (~4 hours)
-*Make sure to pick a campaign, or it'll default to Classics.*  
+*Make sure to pick a [campaign](https://github.com/CATEM1NAL/PD2-Criminal-Dawn/wiki/YAML#campaign), or it'll default to Classics.*  
 A concise mode that can be finished in an evening. Some campaigns are harder than others and as such play time may differ slightly on a per-campaign basis.  
 **Goal**: Campaign  
 **Safe House Tiers**: 1  

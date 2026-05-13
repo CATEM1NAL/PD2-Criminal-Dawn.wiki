@@ -46,19 +46,19 @@ If you want to get your hands deep into the settings yourself, here's some info 
 All DLC in a campaign must be owned in order to play it - if you don't own a DLC, the game will refuse to let you continue.  
 Note that some heists are flagged as **licensed content** - these heists are only accessible to players that purchased PAYDAY 2 prior to the *18th of August, 2024*. If you bought the game after that date, any campaigns containing licensed content are sadly unplayable.
 
-**Classics**: The six launch heists from _PD:TH_.  
+**Classics**: The six launch heists from PD:TH.  
 First World Bank, Heat Street, Panic Room, Green Bridge, Diamond Heist, Slaughterhouse.
 
-**You Guys No Fun**: An assortment of free _Vlad_ heists.  
+**You Guys No Fun**: An assortment of free Vlad heists.  
 Four Stores, Mallcrasher, Nightclub, Aftershock, Meltdown.
 
-**Return Of The Rat**: All heists related to _Hector_ in chronological order.  
+**Return Of The Rat**: All heists related to Hector in chronological order.  
 Watchdogs, Firestarter Day 1, Rats, Hoxton Breakout Day 2, Hoxton Revenge.
 
-**Murky Day**: _Murkywater_ heists.  
+**Murky Day**: Murkywater heists.  
 Shadow Raid, Meltdown, Beneath the Mountain (licensed content), Henry's Rock.
 
-**I Need My Payday Too**: All _Dentist_ heists.  
+**I Need My Payday Too**: All Dentist heists.  
 [Big Bank](https://store.steampowered.com/app/306690), [The Diamond](https://store.steampowered.com/app/337660), [Hotline Miami](https://store.steampowered.com/app/323500), Hoxton Breakout Day 1, [Golden Grin Casino](https://store.steampowered.com/app/374300).
 
 **Greatest Heist Of All**: The final story arc.  

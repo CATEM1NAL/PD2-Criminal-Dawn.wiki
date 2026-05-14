@@ -61,3 +61,5 @@ The number of progression items received doesn't just increase the amount of tim
 - Sicario's smoke bomb now provides a fixed +50% dodge (unaffected by entropy and works with armour).
 - **Agility Shield** (Sicario 7) recovers 10% of your armour on dodge (all armour in vanilla).
 - Damage taken cannot be reduced below 1.
+- All unlockables are available by default (infamy, masks, weapon mods, etc).
+- All bot boosts are available by default.

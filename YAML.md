@@ -99,7 +99,7 @@ How many heists you need to beat for a run to be considered successful. Run leng
 Recommended to use either 4 or 6. Going above 6 isn't feasible with the way the mod is currently designed.
 
 ## Score Checks
-The base number of score checks. This is modified during generation to account for safehouse tiers or simply not having enough checks, so I wouldn't worry *too* much about getting this right. The only major concern would be setting this too high, as the score required for each check is 1 higher than the previous check - this means it scales more the higher it gets.
+The base number of score checks. This is modified during generation to account for safehouse tiers or not having enough locations, so I wouldn't worry *too* much about getting this right. The only major concern would be setting this too high, as the score required for each check is 1 higher than the previous check - this means it scales more the higher it gets.
 
 ## Safehouse Tiers
 How many times the safehouse can be upgraded. Each tier adds 8 score checks. Setting this too high can cause generation to consistently fail with the "Score" goal. When using other goals, the number of tiers is capped at run length.

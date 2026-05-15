@@ -1,7 +1,7 @@
 These settings matter during generation and will dictate your progression, so it's important to get these right! 
 
 # Presets
-The recommended way of setting up your YAML is to start from one of the presets. These are tailored specifically for different purposes, and cover a good range of playthrough lengths.
+The recommended way of setting up your YAML is to start from one of the presets. These are tailored specifically for different purposes, and cover a good range of playthrough lengths. If using Options Creator, the settings for these presets can be found below.
 
 The time estimates given are assuming few interruptions and progression items being received at a quick pace.
 
@@ -12,11 +12,25 @@ Made as a quicker alternative to the 6 heist mode, this skips the small heists a
 **Run Length** & **Safe House Tiers**: 4  
 **Score Checks**: 68
 
+## 4 Heists Turbo
+An shorter version of 4 Heists with half the safehouse tiers and 30 less score checks.
+**Goal**: Original  
+**Run Length**: 4  
+**Safe House Tiers**: 2  
+**Score Checks**: 54
+
 ## 6 Heists (~8 hours)
 The original experience. This is a long playthrough and can be a slow burn, taking an hour or two for just a single heist completion.  
 **Goal**: Original  
 **Run Length** & **Safe House Tiers**: 6  
 **Score Checks**: 72
+
+## 6 Heists Turbo
+An shorter version of 6 Heists with half the safehouse tiers and 30 less score checks.  
+**Goal**: Original  
+**Run Length**: 6  
+**Safe House Tiers**: 3  
+**Score Checks**: 66
 
 ## Campaign (~4 hours)
 *Make sure to pick a [campaign](https://github.com/CATEM1NAL/PD2-Criminal-Dawn/wiki/YAML#campaign), or it'll default to Classics.*  

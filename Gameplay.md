@@ -9,7 +9,8 @@ As you progress through a run the number of points you gain increases, but so do
   - **On:** Number of mutators will scale with heist number (1 mutator for first heist, 2 for second heist, etc).
   - **On + Scaling (default):** Number of mutators will also scale with items received in the same way as difficulty.
   - **Inverted Scaling:** Number of mutators will start maxed out (based on difficulty setting), but _decrease_ as you receive items.
-- **Lethal Death Link**: If enabled death links can send you into custody when you have no downs remaining. This can end your run prematurely!
+- **Lethal Death Link**: *Requires death link to be enabled in your YAML.*  
+Disabled by default. If enabled, death links can send you into custody when you have no downs remaining. This can end your run prematurely!
 - **Heist Toggles**: Allows you to enable or disable heists in each tier. You still need to own the DLC for a heist to be enabled, even if it's enabled in this menu. Stealth only heists can be found in the following tiers, if you don't want to play them:
   - **Tier 1**: Car Shop.  
   - **Tier 3**: Shadow Raid.  

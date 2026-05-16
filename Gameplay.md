@@ -1,4 +1,4 @@
-Criminal Dawn has a unique gameplay loop compared to vanilla PAYDAY 2 where you start a run, play heists, gain points, and send checks. You can receive coins that can be spent to upgrade the safehouse, with each room upgrade also sending a check. Non-score goals also send a check upon reaching new heist milestones (beating the first heist for the first time, beating the second heist for the first time, etc).
+_Criminal Dawn_ has a unique gameplay loop compared to vanilla PAYDAY 2 where you start a run, play heists, gain points, and send checks. You can receive coins that can be spent to upgrade the safehouse, with each room upgrade also sending a check. Non-score goals also send a check upon reaching new heist milestones (beating the first heist for the first time, beating the second heist for the first time, etc).
 
 To limit how far you can go, there's a custom **point of no return system**. Upon masking up, a point of no return will begin ticking for the remainder of the heist - this starts at 10 minutes, but extends each time you receive a progression item. After finishing a heist, the time remaining carries over into the next heist - if you had 3 minutes left, you'll still have 3 minutes left.
 
@@ -50,6 +50,8 @@ The number of progression items received doesn't just increase the amount of tim
 - Shields are replaced with Winters shields on Death Wish+.
 - Enemies cannot penetrate player armour.
 - Enemies cannot pick up bags.
+- Enemy spawns have been reduced by ~25%.
+- Assault breaks always last between 45 and 60 seconds (depending on how long the heist has been loud). Having a hostage forces the 60 second timer.
 - Damage grace period only applies on armour break and duration varies with difficulty. Additionally, revive health is different per difficulty:
   - **Normal:** 2 second grace period, revived with 50% health (10% more than vanilla).
   - **Hard:** 1.5 second grace period, revived with 40% health (same as vanilla).

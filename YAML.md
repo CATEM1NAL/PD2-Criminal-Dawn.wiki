@@ -40,7 +40,7 @@ A concise mode that can be finished in an evening. Some campaigns are harder tha
 **Score Checks**: 77
 
 ## 3240 Points (~10 hours)
-Intended as a simpler, less demanding mode that can be completed somewhat fast. Heist completions don't matter, so you can just focus on playing random heists.  
+A simpler, less demanding mode. Heist completions don't matter, so you can just focus on playing random heists.  
 **Goal**: Score  
 **Safe House Tiers**: 2  
 **Score Checks**: 64

@@ -2,10 +2,10 @@ All the items that the APWorld can generate.
 
 # Progression Items
 All of these items count towards time/objective speed/difficulty scaling, *except* for coins.
-- **Extra Bot**: Start each heist with one extra bot.
-- **Extra Life**: Start each run with one extra life (restores a life mid-run).
-- **Skill**: Gain a random skill that gets re-rolled at the start of each run.
-- **Perk**: Gain a random perk that gets re-rolled at the start of each run.
+- **Extra Bot** (3): Start each heist with one extra bot.
+- **Extra Life** (8): Start each run with one extra life (restores a life mid-run).
+- **Skill** (13): Gain a random skill that gets re-rolled at the start of each run.
+- **Perk** (13): Gain a random perk that gets re-rolled at the start of each run.
 - **Perma-Skill**: A progressive skill line that persists between runs:  
   1. **Cat Burglar**: Falls inflict armor damage.
   2. **Cleaner**: Bag bodies.
@@ -26,9 +26,9 @@ All of these items count towards time/objective speed/difficulty scaling, *excep
 
 # Useful Items
 These items unlock new options that can make the game drastically easier or save a lot of time, but aren't required.
-- **OVE9000 Saw**: Unlocks a primary/secondary saw or the [Laser Chronometer](https://store.steampowered.com/app/4543600).
-- **Deployable**: Allows you to pick 1 of 3 random deployables to unlock and gives you a random deployable upgrade (if applicable).
-- **Armor**: Allows you to pick 1 of 3 random armors to unlock.
+- **OVE9000 Saw** (2): Unlocks a primary/secondary saw or the [Laser Chronometer](https://store.steampowered.com/app/4543600).
+- **Deployable** (9): Allows you to pick 1 of 3 random deployables to unlock and gives you a random deployable upgrade (if applicable).
+- **Armor** (6): Allows you to pick 1 of 3 random armors to unlock. One always generates early.
 
 # Common Items
 ...or the less enticing name, "filler". These can all generate to fill empty locations up to certain limits, except for throwables which always generate 5 and stat boosts which can generate infinitely.

@@ -1,4 +1,4 @@
-All the items that the APWorld can generate.
+All the items that the APWorld can generate. Numbers in brackets represent how many are generated.
 
 # Progression Items
 All of these items count towards time/objective speed/difficulty scaling, *except* for coins.

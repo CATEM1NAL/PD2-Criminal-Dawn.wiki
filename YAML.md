@@ -107,7 +107,7 @@ How many times the safehouse can be upgraded. Each tier adds 8 score checks. Set
 This can affect how long a playthrough takes somewhat considerably, as each tier adds an additional 23 checks. On the flipside, setting it too low can cause the game to become bloated with score checks if there aren't enough available locations. There's a delicate balance of safehouse tiers to score checks that needs to be maintained, which is why starting with one of the presets is highly recommended.
 
 ## Infinite Time
-Disables the timer after obtaining all progression items, putting you squarely in go mode.
+Disables the timer after obtaining all progression items, letting you focus on beating a run.
 
 ## Death Link
 Death links are sent when a heist is failed. Receiving a death link causes you to lose a life the next time you take damage. You can only lose one life this way - multiple queued death links will not take multiple lives.

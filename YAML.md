@@ -71,7 +71,7 @@ Four Stores, Mallcrasher, Nightclub, Aftershock, Meltdown.
 Watchdogs, Firestarter Day 1, Rats, Hoxton Breakout Day 2, Hoxton Revenge.
 
 **Murky Day**: Murkywater heists.  
-Shadow Raid, Meltdown, Beneath the Mountain (licensed content), Henry's Rock.
+Shadow Raid, Meltdown, [Beneath the Mountain](https://store.steampowered.com/app/422400), Henry's Rock.
 
 **I Need My Payday Too**: All Dentist heists.  
 [Big Bank](https://store.steampowered.com/app/306690), [The Diamond](https://store.steampowered.com/app/337660), [Hotline Miami](https://store.steampowered.com/app/323500), Hoxton Breakout Day 1, [Golden Grin Casino](https://store.steampowered.com/app/374300).

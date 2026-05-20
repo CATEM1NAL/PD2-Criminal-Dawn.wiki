@@ -8,7 +8,7 @@ Installing the APWorld is done the same way as [any other APWorld](https://archi
 
 If you're comfortable modifying YAMLs directly and don't use the options creator, I'd recommend starting from one of the presets found in `Players/Templates/Presets`. If you use the options creator, the default settings are the same as the standard 4 heist preset. If you want to try one of the other modes with options creator, the recommended settings [can be found here](https://github.com/CATEM1NAL/PD2-Criminal-Dawn/wiki/YAML#presets).
 
-When it comes to connecting to the multiworld, always make sure you connect before launching the game. The client automatically handles switching between different save files (if they exist), but the mod only loads saves on launch. If you connect while the game is open nothing bad will happen, but you will have to restart the game for the mod to work again.
+When it comes to connecting to the multiworld, **always** make sure you connect before launching the game. The client automatically handles switching between different save files (if they exist), but the mod only loads saves on launch. If you connect while the game is open nothing bad will happen, but you will have to restart the game for the mod to work again.
 
 # Updating
 Hotfixes (going from 0.6.1 to 0.6.2) will always be safe to download, but minor updates (e.g. going from 0.5.x to 0.6.x) will be incompatible with existing multiworlds and **will** cause crashes.

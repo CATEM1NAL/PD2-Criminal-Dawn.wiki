@@ -46,7 +46,7 @@ Short, simple mode with full heist randomisation. Completions aren't required, s
 **Score Checks**: 64
 
 # Settings
-If you want to get your hands deep into the settings yourself, here's some info on what they do and how they work.
+If you want to mess with the settings yourself, here's some info on what they do and how they work.
 
 ## Goal
 **Original**: Heists are randomly generated using a tiering system, where the heists get more complex/grander in scope as you progress. You win after successfully completing a run, where the last heist will always be *White House* or *[Crude Awakening](https://store.steampowered.com/app/2353512)*.

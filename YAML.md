@@ -3,7 +3,7 @@ These settings matter during generation and will dictate your progression, so it
 # Presets
 The recommended way of setting up your YAML is to start from one of the presets. These are tailored specifically for different purposes, and cover a good range of playthrough lengths. If using Options Creator, the settings for these presets can be found below.
 
-The time estimates given are assuming few interruptions and progression items being received at a quick pace.
+The time estimates given are assuming few interruptions and progression items being received at a quick pace. The more games there are in the multiworld, the longer these will take.
 
 ## 4 Heists (~5 hours)
 _This is the same as the default YAML._  

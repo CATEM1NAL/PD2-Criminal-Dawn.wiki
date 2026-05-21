@@ -13,7 +13,7 @@ Made as a quicker alternative to the 6 heist mode, this skips the small heists a
 **Score Checks**: 68
 
 ### Turbo (~4 hours)
-An shorter version with half the safehouse tiers and 30 less score checks.  
+A shorter version with half the safehouse tiers and 30 less score checks.  
 **Goal**: Original  
 **Run Length**: 4  
 **Safe House Tiers**: 2  
@@ -26,7 +26,7 @@ The original experience. This is a long playthrough and can be a slow burn, ofte
 **Score Checks**: 72
 
 ### Turbo (~4 hours)
-An shorter version with half the safehouse tiers and 30 less score checks.  
+A shorter version with half the safehouse tiers and 30 less score checks.  
 **Goal**: Original  
 **Run Length**: 6  
 **Safe House Tiers**: 3  

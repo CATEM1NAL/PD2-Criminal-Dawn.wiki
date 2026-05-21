@@ -5,7 +5,7 @@ The recommended way of setting up your YAML is to start from one of the presets.
 
 The time estimates given are assuming few interruptions and progression items being received at a quick pace.
 
-## 4 Heists
+## 4 Heists (~5 hours)
 _This is the same as the default YAML._  
 Made as a quicker alternative to the 6 heist mode, this skips the small heists and puts you straight into the bigger ones.  
 **Goal**: Original  

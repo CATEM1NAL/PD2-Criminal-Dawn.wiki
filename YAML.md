@@ -20,7 +20,7 @@ An shorter version with half the safehouse tiers and 30 less score checks.
 **Score Checks**: 54
 
 ## 6 Heists (~8 hours)
-The original experience. This is a long playthrough and can be a slow burn, taking an hour or two for just a single heist completion.  
+The original experience. This is a long playthrough and can be a slow burn, taking an hour or two for the later heist completions.  
 **Goal**: Original  
 **Run Length** & **Safe House Tiers**: 6  
 **Score Checks**: 72

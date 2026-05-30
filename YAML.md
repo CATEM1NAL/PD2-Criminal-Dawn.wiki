@@ -34,7 +34,7 @@ A shorter version with half the safehouse tiers and 30 less score checks.
 
 ## Campaign (~4 hours)
 *Make sure to pick a [campaign](https://github.com/CATEM1NAL/PD2-Criminal-Dawn/wiki/YAML#campaign), or it'll default to Classics.*  
-Play through a set of fixed heists. Some campaigns are harder than others and as such play time may differ slightly on a per-campaign basis.  
+Play through a fixed set of heists with minimal unlocks. Some campaigns are harder than others and as such play time may differ slightly on a per-campaign basis.  
 **Goal**: Campaign  
 **Safe House Tiers**: 1  
 **Score Checks**: 77

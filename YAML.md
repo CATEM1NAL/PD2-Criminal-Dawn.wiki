@@ -97,7 +97,7 @@ Bank Heist: Cash, GO Bank, Brooklyn Bank, [San Martín Bank](https://store.steam
 **Gun Runners**: Various heists containing lootable weapons.  
 Firestarter day 1, Aftershock, [Brooklyn 10-10](https://store.steampowered.com/app/591710), [Bomb: Dockyard](https://store.steampowered.com/app/339480), [Midland Ranch](https://store.steampowered.com/app/1945681), [Border Crossing](https://store.steampowered.com/app/1184411).
 
-**Stealth Mission**: Every stealth heist, organised in such a way to maximise pain and suffering.  
+**Stealth Mission**: Every stealth heist, organised to maximise your pain and suffering.  
 Breakin' Feds, [Yacht Heist](https://store.steampowered.com/app/591710), Murky Station (licensed), Shadow Raid, Car Shop.
 
 ## Run Length

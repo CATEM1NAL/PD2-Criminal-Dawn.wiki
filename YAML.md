@@ -91,8 +91,14 @@ Reservoir Dogs (licensed content), Brooklyn Bank, Shacklethorne Auction, Breakin
 **[Texas Heat](https://store.steampowered.com/bundle/34124)**: The _Texas Heat_ heists. _Lost In Transit_ is excluded due to an issue with the multiple point of no return timers.  
 [Midland Ranch](https://store.steampowered.com/app/1945681), [Hostile Takeover](https://store.steampowered.com/app/2215010), [Crude Awakening](https://store.steampowered.com/app/2353512).
 
-**Follow The Money**: Every bank heist.   
+**Follow The Money**: Every bank heist.  
 Bank Heist: Cash, GO Bank, Brooklyn Bank, [San Martín Bank](https://store.steampowered.com/app/1252200), First World Bank, [Big Bank](https://store.steampowered.com/app/306690).
+
+**Gun Runners**: Various heists containing lootable weapons.  
+Firestarter day 1, Aftershock, [Brooklyn 10-10](https://store.steampowered.com/app/591710), [Bomb: Dockyard](https://store.steampowered.com/app/339480), [Midland Ranch](https://store.steampowered.com/app/1945681), [Border Crossing](https://store.steampowered.com/app/1184411).
+
+**Stealth Mission**: Every stealth heist, organised in such a way to maximise pain and suffering.  
+Breakin' Feds, [Yacht Heist](https://store.steampowered.com/app/591710), Murky Station (licensed), Shadow Raid, Car Shop.
 
 ## Run Length
 *Only used if "Original" is selected as the goal.*

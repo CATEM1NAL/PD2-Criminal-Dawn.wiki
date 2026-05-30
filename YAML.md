@@ -85,10 +85,10 @@ Reservoir Dogs (licensed content), Brooklyn Bank, Shacklethorne Auction, Breakin
 **[Silk Road](https://store.steampowered.com/bundle/18043)**: The _Silk Road_ heists.  
 [Border Crossing](https://store.steampowered.com/app/1184411), [San Martín Bank](https://store.steampowered.com/app/1252200), [Breakfast in Tijuana](https://store.steampowered.com/app/1347750), [Buluc's Mansion](https://store.steampowered.com/app/1449450).
 
-**[City Of Gold](https://store.steampowered.com/bundle/26130)**: The _City Of Gold_ heists. _Ukrainian Prisoner_ is notably excluded due to an issue with the "Vlad dies" timer.  
+**[City Of Gold](https://store.steampowered.com/bundle/26130)**: The _City Of Gold_ heists. _Ukrainian Prisoner_ is excluded due to an issue with the "Vlad dies" timer.  
 [Dragon Heist](https://store.steampowered.com/app/1555040), [Black Cat](https://store.steampowered.com/app/1778790), [Mountain Master](https://store.steampowered.com/app/1906240).
 
-**[Texas Heat](https://store.steampowered.com/bundle/34124)**: The _Texas Heat_ heists. _Lost In Transit_ is notably excluded due to an issue with the multiple point of no return timers.  
+**[Texas Heat](https://store.steampowered.com/bundle/34124)**: The _Texas Heat_ heists. _Lost In Transit_ is excluded due to an issue with the multiple point of no return timers.  
 [Midland Ranch](https://store.steampowered.com/app/1945681), [Hostile Takeover](https://store.steampowered.com/app/2215010), [Crude Awakening](https://store.steampowered.com/app/2353512).
 
 **Follow The Money**: Every bank heist.   

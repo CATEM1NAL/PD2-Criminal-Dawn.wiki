@@ -1,4 +1,4 @@
-All gameplay affecting changes are found in the in-game mod options, which can be accessed from the menu at any time `Options > Mod Options > Criminal Dawn`:
+All gameplay affecting changes are found in the in-game mod options, which can be accessed from the menu at any time (`Options > Mod Options > Criminal Dawn`):
 
 - **Difficulty**: Adjusts the difficulty cap. Over your playthrough and as you progress through a run, the difficulty will inch closer towards the cap. Defaults to _Overkill_.
 - **Mutator Mode**: Allows you to change how random mutators are applied, or if they should apply at all:

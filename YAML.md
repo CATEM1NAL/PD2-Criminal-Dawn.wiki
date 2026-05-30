@@ -106,12 +106,6 @@ How many times the safehouse can be upgraded. Each tier adds 8 score checks. Set
 
 This can affect how long a playthrough takes somewhat considerably, as each tier adds an additional 23 checks. On the flipside, setting it too low can cause the game to become bloated with score checks if there aren't enough available locations. There's a delicate balance of safehouse tiers to score checks that needs to be maintained, which is why starting with one of the presets is highly recommended.
 
-## Infinite Time
-Disables the timer after obtaining all progression items, letting you focus on simply finishing a run and not having to worry about racing the clock.
-
-## Death Link
-Death links are sent when a heist is failed. Receiving a death link causes you to lose a life the next time you take damage. You can only lose one life this way - multiple queued death links will not take multiple lives.
-
 ## Early Bot
 The early game can be quite rough when playing solo. Without a way to self revive, your run is guaranteed to end as soon as you go down regardless of how many lives you have - this setting is here to alleviate that by guaranteeing a bot always generates within sphere 1, making the early game significantly more comfortable. If playing alone this is recommended to stay on - if you're planning on playing multiplayer, this doesn't matter nearly as much and you can turn it off.
 

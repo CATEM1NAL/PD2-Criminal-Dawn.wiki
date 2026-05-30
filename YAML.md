@@ -68,13 +68,16 @@ First World Bank, Heat Street, Panic Room, Green Bridge, Diamond Heist, Slaughte
 Four Stores, Mallcrasher, Nightclub, Aftershock, Meltdown.
 
 **Return Of The Rat**: All heists related to Hector in chronological order.  
-Watchdogs, Firestarter Day 1, Rats, Hoxton Breakout Day 2, Hoxton Revenge.
+Watchdogs, Firestarter day 1, Rats, Hoxton Breakout day 2, Hoxton Revenge.
+
+**Death Of Democracy**: Elephant heists.  
+Framing Frame day 3, Election Day bank, Big Oil day 2.
 
 **Murky Day**: Murkywater heists.  
 Shadow Raid, Meltdown, [Beneath the Mountain](https://store.steampowered.com/app/422400), Henry's Rock.
 
 **I Need My Payday Too**: All Dentist heists.  
-[Big Bank](https://store.steampowered.com/app/306690), [The Diamond](https://store.steampowered.com/app/337660), [Hotline Miami](https://store.steampowered.com/app/323500), Hoxton Breakout Day 1, [Golden Grin Casino](https://store.steampowered.com/app/374300).
+[Big Bank](https://store.steampowered.com/app/306690), [The Diamond](https://store.steampowered.com/app/337660), [Hotline Miami](https://store.steampowered.com/app/323500), Hoxton Breakout day 1, [Golden Grin Casino](https://store.steampowered.com/app/374300).
 
 **Greatest Heist Of All**: The final story arc.  
 Reservoir Dogs (licensed content), Brooklyn Bank, Shacklethorne Auction, Breakin' Feds, Hell's Island, White House.

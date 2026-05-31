@@ -25,7 +25,7 @@ The original experience. This is a long playthrough and can be a slow burn, ofte
 **Run Length** & **Safe House Tiers**: 6  
 **Score Checks**: 72
 
-### Turbo (~4 hours)
+### Turbo (~5 hours)
 A shorter version with half the safehouse tiers and 30 less score checks.  
 **Goal**: Original  
 **Run Length**: 6  

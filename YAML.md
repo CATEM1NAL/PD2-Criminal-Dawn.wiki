@@ -19,13 +19,13 @@ A shorter version with half the safehouse tiers and 30 less score checks.
 **Safe House Tiers**: 2  
 **Score Checks**: 54
 
-## 6 Heists (~6 hours)
-The original experience. This is a long playthrough and can be a slow burn, often requiring some level of score grinding to be able to beat the later heists.  
+## 6 Heists (~5 hours)
+The original experience. All heist tiers are playable, and some level of score grinding is required to reach and finish the later heists.   
 **Goal**: Original  
 **Run Length** & **Safe House Tiers**: 6  
 **Score Checks**: 72
 
-### Turbo (~5 hours)
+### Turbo (~4 hours)
 A shorter version with half the safehouse tiers and 30 less score checks.  
 **Goal**: Original  
 **Run Length**: 6  

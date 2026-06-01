@@ -11,4 +11,4 @@ If you're comfortable modifying YAMLs directly and don't use the options creator
 When it comes to connecting to the multiworld, **always** make sure you connect before launching the game. The client automatically handles switching between different save files (if they exist), but the mod only loads saves on launch. If you connect while the game is open nothing bad will happen, but you will have to restart the game for the mod to work again.
 
 # Updating
-Hotfixes (going from 0.6.1 to 0.6.2) will always be safe to download, but minor updates (e.g. going from 0.5.x to 0.6.x) will be incompatible with existing multiworlds and **will** cause crashes.
+Hotfixes (going from 0.6.1 to 0.6.2) will always be safe to download, but minor updates (e.g. going from 0.5.x to 0.6.x) are not guaranteed to be compatible and will likely have issues.

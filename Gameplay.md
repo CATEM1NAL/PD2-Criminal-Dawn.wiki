@@ -18,6 +18,9 @@ The number of progression items received doesn't just increase the amount of tim
 - Remaining downs persist between heists. You restore one between heists.
 - You come out of custody with no extra downs (all downs in vanilla).
 - Doctor bags only restore one down (all downs in vanilla).
+- Non-recoverable throwables are now on a cooldown. Grenade cases have been disabled.
+- All non-deployable sources of healing are flat instead of percentage based.
+- All max health bonuses are flat instead of percentage based.
 - Player base health has been slightly reduced to 200 (230 in vanilla).
 - Lighter armours recover faster, while heavier armours take longer to recover:
   - **Two-Piece Suit:** 1s regen (affected by suppression).
@@ -27,7 +30,7 @@ The number of progression items received doesn't just increase the amount of tim
   - **Flak Jacket:** 4.5s regen (ignores suppression).
   - **Combined Tactical Vest:** 6s regen (ignores suppression).
   - **Improved Combined Tactical Vest:** 7.5s regen (ignores suppression).
-- **Tooth and Claw** (Hitman 9) isn't a fixed 1.5s armour regen on armour break - it's now half of your normal regen time, to a minimum of 1.5s.
+- **Tooth and Claw** (Hitman 9) isn't a fixed 1.5s armour regen on armour break - it's now half of your normal regen time, to a minimum of 3s.
 - Enemy health is locked at **Overkill** values on all difficulties, with a lower headshot/crit multiplier (same as vanilla Normal/Hard).
 - Enemy base damage is locked at **Hard** values, with some tweaks for problematic enemies to bring them in line.
   - Enemy damage fall-off/ramp-up values are based on **Overkill**/**Mayhem**.
@@ -51,6 +54,9 @@ The number of progression items received doesn't just increase the amount of tim
   - Each consecutive dodge also adds a stack of **entropy** (5% dodge penalty) to prevent insane dodge values from being untouchable. Entropy is reset upon taking damage.
 - Sicario's smoke bomb now provides a fixed +50% dodge (unaffected by entropy and works with armour).
 - **Agility Shield** (Sicario 7) restores 2 HP on dodge (restores all armour in vanilla).
+- **Hysteria stacks** now build and decay over 2 seconds, turning it into a short burst of damage reduction.
+- **Virtue** (Stoic 1) now queues *all* damage taken rather than 75%, but is applied much quicker over **6** seconds.
 - Damage taken cannot be reduced below 1.
+- Tag Team's gas dispenser heals half as much, the damage absorption has been halved, and the timer extension on kill has been reduced to 1 second.
 - All unlockables are available by default (infamy, masks, weapon mods, etc).
 - All bot boosts are available by default.

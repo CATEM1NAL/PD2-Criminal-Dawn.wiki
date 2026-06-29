@@ -55,8 +55,8 @@ The number of progression items received doesn't just increase the amount of tim
 - Sicario's smoke bomb now provides a fixed +50% dodge (unaffected by entropy and works with armour).
 - **Agility Shield** (Sicario 7) restores 2 HP on dodge (restores all armour in vanilla).
 - **Hysteria stacks** now build and decay over 2 seconds, turning it into a short burst of damage reduction.
-- **Virtue** (Stoic 1) now queues *all* damage taken rather than 75%, but is applied much quicker over 6 seconds.
+- **Virtue** (Stoic 1) now queues *all* damage taken rather than 75%, but is applied much quicker over 6 seconds (12 seconds in vanilla).
 - Damage taken cannot be reduced below 1.
-- Tag Team's gas dispenser heals half as much, the damage absorption has been halved, and the timer extension on kill has been reduced to 1 second.
+- Tag Team's gas dispenser heals half as much, the damage absorption has been halved, and the timer extension on kill has been reduced to 1 second (1.3 seconds in vanilla).
 - All unlockables are available by default (infamy, masks, weapon mods, etc).
 - All bot boosts are available by default.

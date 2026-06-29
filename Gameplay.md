@@ -51,7 +51,7 @@ The number of progression items received doesn't just increase the amount of tim
   - **Death Wish:** 0.25 second grace period, revived with 15% health (5% more than vanilla).
   - **Death Sentence:** No grace period, revived with 10% health (same as vanilla).
 - Dodge is no longer random, instead stacking for each shot you take until it exceeds 100%. With 25% dodge you will take 3 shots and then dodge 1, for example.
-  - Each consecutive dodge also adds a stack of **entropy** (5% dodge penalty) to prevent insane dodge values from being untouchable. Entropy is reset upon taking damage.
+  - Each consecutive dodge also adds a stack of **entropy** (10% dodge penalty) to prevent insane dodge values from being untouchable. Entropy is reset upon taking damage.
 - Sicario's smoke bomb now provides a fixed +50% dodge (unaffected by entropy and works with armour).
 - **Agility Shield** (Sicario 7) restores 2 HP on dodge (restores all armour in vanilla).
 - **Hysteria stacks** now build and decay over 2 seconds, turning it into a short burst of damage reduction.

@@ -1,4 +1,6 @@
 # Multiplayer Compatibility
+**Make sure you launch the game with -steamMM in your launch options, or multiplayer won't work!**
+
 As long as everyone that wants to play together connects to the same multiworld slot, you can play multiplayer just fine. Players on different slots can't crossplay due to potential issues with goal conflicts.
 
 Because all it takes is connecting to the slot to play multiplayer, this means anyone else in the multiworld can join your game at any time if they wish! Get BKd and don't know what to do? Join the Payday lobby and help out!
